@@ -1,0 +1,6 @@
+.layoutMainContent {
+  display: flex;
+}
+.layoutContent {
+  flex-grow: 4;
+}
