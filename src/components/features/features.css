@@ -1,0 +1,51 @@
+.feature {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 42px;
+}
+.featureWrapper {
+    flex: 1;
+    padding: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    box-shadow: 0 0 15px -10px rgba(0, 0, 0, .75);
+}
+.featureTitle {
+    font-size: 20px;
+}
+.featureInfo {
+    display: flex;
+    align-items: center;
+    margin: 10px 0px;
+}
+.featureInfoMoney {
+    font-size: 30px;
+    font-weight: 600;
+}
+.featureInfoRate {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+}
+.featureInfoRateNumber {
+
+}
+.featureInfoRateIcon {
+    margin-left: 5px;
+}
+.negative {
+    color: red;
+}
+.positive {
+    color: green;
+}
+
+.featureSub {
+    font-size: 15px;
+    color: #888;
+}
