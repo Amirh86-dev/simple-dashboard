@@ -19,6 +19,7 @@
     font-weight: bold;
     cursor: pointer;
     color: darkblue;
+    font-family: "SUSBold";
 }
 .navbarRightSection {
     display: flex;
