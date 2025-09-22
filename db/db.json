@@ -1,0 +1,32 @@
+{
+  "Home": {
+    "feature": [
+      {"id": 1, "title": "Revanue", "money": 2415, "Rate": 11.4, "state": "-" },
+      {"id": 2, "title": "Sales", "money": 4415, "Rate": 1.4, "state": "-" },
+      {"id": 3, "title": "Cost", "money": 2225, "Rate": 2.4, "state": "+" }
+    ],
+    "chart": {
+      "title": "User Analytics",
+      "data": [
+        { "name": "Feb", "Sales": 400 },
+        { "name": "Mar", "Sales": 500 },
+        { "name": "Apr", "Sales": 550 },
+        { "name": "May", "Sales": 600 },
+        { "name": "Jun", "Sales": 775 },
+        { "name": "Jul", "Sales": 400 },
+        { "name": "Agu", "Sales": 500 },
+        { "name": "Sep", "Sales": 550 },
+        { "name": "Oct", "Sales": 600 },
+        { "name": "Nov", "Sales": 775 },
+        { "name": "Dec", "Sales": 526 }
+      ]
+    }
+  },
+  "comments": [
+    { "id": "1", "text": "a comment about post 1", "postId": "1" },
+    { "id": "2", "text": "another comment about post 1", "postId": "1" }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
