@@ -12,8 +12,6 @@ const Features = () => {
     getFeaturesData(setData, setIsLoad);
   }, []);
 
-  console.log(data);
-
   return (
     <div className="feature">
       {isLoad ? (
