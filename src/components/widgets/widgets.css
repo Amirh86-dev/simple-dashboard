@@ -1,0 +1,44 @@
+.rightWidget {
+  flex: 1;
+  padding: 20px;
+  box-shadow: 0 0 15px -10px rgba(0, 0, 0, 0.75);
+}
+.rightWidgetTitle {
+  font-size: 22px;
+}
+.rightWidgetList {
+  list-style: none;
+}
+.rightWidgetListItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+}
+.rightWidgetItemImg {
+}
+.rightWidgetItemText {
+  display: flex;
+  flex-direction: column;
+}
+.rightWidgetItemTitle {
+  font-weight: 600;
+}
+.rightWidgetItemJob {
+  font-weight: 300;
+}
+.rightWidgetItemBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    outline: none;
+    padding: 7px 10px;
+    color: #555;
+    background-color: #eeeef7;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
