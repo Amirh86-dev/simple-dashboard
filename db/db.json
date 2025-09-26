@@ -1,5 +1,5 @@
 {
-  "Home": {
+  "home": {
     "feature": [
       {
         "id": 1,
@@ -28,7 +28,7 @@
       ]
     }
   },
-  "Users": [
+  "users": [
     {
       "id": "1",
       "fristName": "Amir",
@@ -52,6 +52,36 @@
       "fristName": "barbod",
       "lastName": "baraty",
       "job": "Front-End Developer"
+    }
+  ],
+  "transActions": [
+    {
+      "id": "1",
+      "date": "2 May 2025",
+      "amount": 125,
+      "status": "approved",
+      "userId": "1"
+    },
+    {
+      "id": "2",
+      "date": "26 May 2025",
+      "amount": 245,
+      "status": "declined",
+      "userId": "3"
+    },
+    {
+      "id": "3",
+      "date": "13 Jun 2025",
+      "amount": 456.56,
+      "status": "approved",
+      "userId": "2"
+    },
+    {
+      "id": "4",
+      "date": "8 Feb 2025",
+      "amount": 45,
+      "status": "pending",
+      "userId": "1"
     }
   ]
 }

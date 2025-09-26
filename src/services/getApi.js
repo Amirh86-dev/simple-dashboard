@@ -1,5 +1,5 @@
 export const getFeaturesData = async (setState, setLoad) => {
-  await fetch("http://localhost:8000/Home")
+  await fetch("http://localhost:8000/home")
     .then((res) => res.json())
     .then((data) => {
       setState(data.feature);
@@ -7,7 +7,7 @@ export const getFeaturesData = async (setState, setLoad) => {
     });
 };
 export const getChartHomeData = async (setState, setLoad) => {
-  await fetch("http://localhost:8000/Home")
+  await fetch("http://localhost:8000/home")
     .then((res) => res.json())
     .then((data) => {
       setState(data.chart);
@@ -15,7 +15,15 @@ export const getChartHomeData = async (setState, setLoad) => {
     });
 };
 export const getAllUsers = async (setState, setLoad) => {
-  await fetch("http://localhost:8000/Users")
+  await fetch("http://localhost:8000/users")
+    .then((res) => res.json())
+    .then((data) => {
+      setState(data);
+      setLoad(true);
+    });
+};
+export const getAllTransActions = async (setState, setLoad) => {
+  await fetch("http://localhost:8000/users?_embed=transActions")
     .then((res) => res.json())
     .then((data) => {
       setState(data);
