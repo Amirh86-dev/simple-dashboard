@@ -2,8 +2,30 @@
   margin-top: 20px;
   padding: 20px;
   box-shadow: 0 0 15px -10px rgba(0, 0, 0, 0.75);
-  height: 320px;
+  height: fit-content;
 }
 .chartTitle {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
+  align-self: flex-start;
+}
+/* Project Responsive */
+
+@media only screen and (max-width: 1366px) {
+    .chart {
+    margin-top: 20px;
+    padding: 20px;
+    box-shadow: 0 0 15px -10px rgba(0, 0, 0, 0.75);
+    height: 320px;
+  }
+}
+@media only screen and (max-width: 1200px) {
+}
+
+@media only screen and (max-width: 992px) {
+}
+
+@media only screen and (max-width: 768px) {
+}
+
+@media only screen and (max-width: 576px) {
 }
