@@ -1,0 +1,24 @@
+.avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+.actionContainerUser{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.editLinkUser {
+    background: rgb(2, 190, 87);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.deleteIconUser {
+    color: rgb(224, 21, 6);
+}
