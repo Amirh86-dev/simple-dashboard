@@ -9,6 +9,7 @@ import { Link } from "react-router";
 import DeleteOutlineIcon from "@mui/icons-material/DeleteOutline";
 import DeleteAlert from "../../components/deleteAlert/DeleteAlert";
 import { deleteUser } from "../../services/deleteApi";
+import Container from "@mui/material/Container";
 
 const UserList = () => {
   const [rows, setRows] = useState([]);
@@ -94,9 +95,9 @@ const UserList = () => {
   ];
 
   return (
-    <div>
+    <Container>
       {isLoading ? (
-        <Box sx={{ height: 400, width: "100%" }}>
+        <Box sx={{ height: 400, width: "100%" }} className="usersContainer">
           <DeleteAlert
             show={deleteAlert}
             closeAlert={deleteAlertClose}
@@ -123,7 +124,7 @@ const UserList = () => {
           className="featureWrapper"
         />
       )}
-    </div>
+    </Container>
   );
 };
 
