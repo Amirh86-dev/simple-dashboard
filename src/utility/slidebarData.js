@@ -10,6 +10,7 @@ import DynamicFeedIcon from "@mui/icons-material/DynamicFeed";
 import ChatBubbleOutlineIcon from "@mui/icons-material/ChatBubbleOutline";
 import WorkOutlineIcon from "@mui/icons-material/WorkOutline";
 import ReportIcon from "@mui/icons-material/Report";
+import SupervisorAccountOutlinedIcon from '@mui/icons-material/SupervisorAccountOutlined';
 
 const menuList = [
   {
@@ -28,7 +29,7 @@ const menuList = [
       { id: 30, icon: <PermIdentityIcon />, text: "User", link: "/users" },
       {
         id: 31,
-        icon: <PermIdentityIcon />,
+        icon: <SupervisorAccountOutlinedIcon />,
         text: "New User",
         link: "/newUser",
       },
