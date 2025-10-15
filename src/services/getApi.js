@@ -30,3 +30,11 @@ export const getAllTransActions = async (setState, setLoad) => {
       setLoad(true);
     });
 };
+export const getOneUser = async (userId, setState, setLoad) => {
+  await fetch(`http://localhost:8000/users/${userId}`)
+    .then((res) => res.json())
+    .then((data) => {
+      setState(data);
+      setLoad(true);
+    });
+};
