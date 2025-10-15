@@ -1,24 +1,80 @@
 .avatar {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5px;
 }
-.actionContainerUser{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.actionContainerUser {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 .editLinkUser {
-    background: rgb(2, 190, 87);
-    border: none;
-    padding: 5px 10px;
-    border-radius: 10px;
-    -webkit-border-radius: 10px;
-    -moz-border-radius: 10px;
-    -ms-border-radius: 10px;
-    -o-border-radius: 10px;
+  background: rgb(2, 190, 87);
+  border: none;
+  padding: 5px 10px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
 }
 .deleteIconUser {
-    color: rgb(224, 21, 6);
+  color: rgb(224, 21, 6);
+}
+.usersContainer {
+  box-shadow: 0 0 15px -10px rgba(0, 0, 0, 0.75);
+}
+.editBoxContainer {
+  padding: 20px;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.inputContainer {
+  margin: 30px 5px 0 5px;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.buttonContainer {
+  display: flex;
+  gap: 40px;
+}
+.buttonContainer button {
+  flex-basis: 50%;
+  height: 50px;
+}
+.editParent {
+  position: relative;
+}
+.succsessAlert {
+  transition: all 250ms ease-in-out;
+  position: fixed;
+  right: 0;
+  left: 0;
+  -webkit-transition: all 250ms ease-in-out;
+  -moz-transition: all 250ms ease-in-out;
+  -ms-transition: all 250ms ease-in-out;
+  -o-transition: all 250ms ease-in-out;
+}
+.succsessAlert.hiden {
+  bottom: -100px;
+}
+.succsessAlert.show {
+  bottom: 0;
+  animation-name: fateAlert;
+  animation-duration: 250ms;
+}
+
+@keyframes fateAlert {
+  from {
+    bottom: -100px;
+  }
+  to {
+    bottom: 0px;
+  }
 }
